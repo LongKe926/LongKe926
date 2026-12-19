@@ -35,9 +35,9 @@ Dlalogs Volurme - 0
 ## Controls
 ### Key Bindings
 Attack - LMB & ESC<br>
-Gap Jammer - Mouse button 4 & Tab<br>
+Gap Jammer - Mouse button 4<br>
 Jump - Space<br>
-Dash - RMB<br>
+Dash - RMB & Alt<br>
 Crouch - Shift<br>
 Interaction - F<br>
 Activate Skill - Q<br>
