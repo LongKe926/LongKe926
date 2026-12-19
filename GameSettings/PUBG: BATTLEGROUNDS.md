@@ -18,7 +18,7 @@ Shadows - Very Low<br>
 Textures - High<br>
 Effects - Very Low<br>
 Foliage - Very Low<br>
-View Distance - Ultra<br>
+View Distance - High<br>
 Sharpen - Enable<br>
 V-Sync - Disable<br>
 Motion Blur - Disable<br>
