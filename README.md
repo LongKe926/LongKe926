@@ -26,4 +26,4 @@ Hello, My name is Long_Ke
 | Monitor | KTC H27T22S Gen 3 27" 2k 210Hz |
 | Mouse | Razer DeathAdder Essential |
 | Keyboard | Redragon KS104 Dragon Dance Switch |
-| Headphones | NICEHCK YUANDAO JI 3.5mm |
+| Headphones | NICEHCK DB2 3.5mm |
